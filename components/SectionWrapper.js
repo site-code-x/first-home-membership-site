@@ -1,0 +1,16 @@
+export default function SectionWrapper({ id, eyebrow, title, description, children, className = '' }) {
+  return (
+    <section id={id} className={`py-16 md:py-24 ${className}`}>
+      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+        {(eyebrow || title || description) && (
+          <div className="mb-10 max-w-3xl">
+            {eyebrow && <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-sage">{eyebrow}</p>}
+            {title && <h2 className="text-3xl font-semibold text-ink md:text-4xl">{title}</h2>}
+            {description && <p className="mt-4 text-lg text-muted">{description}</p>}
+          </div>
+        )}
+        {children}
+      </div>
+    </section>
+  );
+}
