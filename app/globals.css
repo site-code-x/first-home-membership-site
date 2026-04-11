@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+body { @apply bg-bg text-ink antialiased; }
+h1, h2, h3, h4 { @apply tracking-tight text-ink; }
+p { @apply leading-relaxed text-muted; }
+
+a, button, input, select, textarea {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/35 focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+}
